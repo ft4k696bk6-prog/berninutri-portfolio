@@ -4,6 +4,8 @@ BerniNutri is a mobile-first AI nutrition tracker prototype. It lets a user uplo
 
 PL: BerniNutri to prototyp aplikacji AI do pomocniczej analizy posiłków ze zdjęcia. Wyniki są estymacją, nie poradą medyczną ani dietetyczną.
 
+Kacper Bernecki, autor prototypu, opisuje też [jak wdraża AI w firmach](https://bernecki.dev/wdrozenia-ai-dla-firm).
+
 ## Live demo
 
 https://berninutri-portfolio.vercel.app
